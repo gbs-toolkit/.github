@@ -11,7 +11,15 @@ The model can read & patch GB Studio resources, build the ROM, drive an emulator
 | [`claude-gbs-marketplace`](https://github.com/gbs-toolkit/claude-gbs-marketplace) | Claude Code plugin marketplace |
 | [`claude-gbs-plugin`](https://github.com/gbs-toolkit/claude-gbs-plugin)           | The plugin itself — skills + `.mcp.json` |
 | [`mcp-server`](https://github.com/gbs-toolkit/mcp-server)                          | MCP server — published as [`@gbs-toolkit/mcp-server`](https://www.npmjs.com/package/@gbs-toolkit/mcp-server) on npm |
-| [`claude-gbs-mbti-demo`](https://github.com/gbs-toolkit/claude-gbs-mbti-demo)     | Reference MBTI personality test project |
+
+## Reference demos
+
+| Repo | Genre | Status |
+|------|-------|--------|
+| [`claude-gbs-mbti-demo`](https://github.com/gbs-toolkit/claude-gbs-mbti-demo) | MBTI personality quiz | working ROM |
+| [`claude-gbs-rpg-demo`](https://github.com/gbs-toolkit/claude-gbs-rpg-demo) | Top-down RPG | skeleton |
+| [`claude-gbs-platformer-demo`](https://github.com/gbs-toolkit/claude-gbs-platformer-demo) | Side-scrolling platformer | skeleton |
+| [`claude-gbs-maga-demo`](https://github.com/gbs-toolkit/claude-gbs-maga-demo) | Satirical text-adventure | skeleton |
 
 ## Quick start
 
